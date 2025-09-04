@@ -1,0 +1,14 @@
+[
+  {
+    "id": "0940aed1-40f4-4d04-9119-5ba03eb30ced",
+    "text": "Забрать Дениса с работы :)",
+    "completed": false,
+    "createdAt": "2025-09-04T15:00:39.309Z"
+  },
+  {
+    "id": "53953ffb-973b-4cbc-933a-9b0c1340e6f6",
+    "text": "Зарядить  MacBook",
+    "completed": true,
+    "createdAt": "2025-09-04T15:00:21.051Z"
+  }
+]
